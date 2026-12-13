@@ -198,6 +198,28 @@
     "motif": "PET \u2192 PLAY \u2192 RETURN"
   },
   {
+    "slug": "monster-orders",
+    "name": "Monster Orders!",
+    "category": "Games",
+    "status": "Published",
+    "color": "#f7aa89",
+    "tag": "Feed the monsters. Run the factory.",
+    "description": "A public Roblox game: serve food orders to four cartoon monsters, send them down the conveyor and upgrade the factory.",
+    "detail": "A cartoon factory map built in Roblox Studio with Luau scripts. Players read each order, send the right food down physical conveyors that also carry characters, earn coins and spend them on Workshop upgrades. The server calculates coins, prices and rewards and stores progress. Recipe checks ran on two Studio clients; joining through Roblox Player from an independent account was not verified in this portfolio review.",
+    "features": [
+      "Four monsters and 24 monster-and-food combinations with unique reactions",
+      "Physical conveyor belts for food and players, plus Workshop factory upgrades",
+      "Server-side coins and saved progress; four optional cosmetic game passes"
+    ],
+    "stack": "Roblox Studio \u00b7 Luau",
+    "action": "Play on Roblox",
+    "url": "https://www.roblox.com/games/87441455856256/MONSTER-ORDERS",
+    "secondary": "https://edrystarz.github.io/artem-pronin-portfolio-public/editor/#monster-orders",
+    "secondary_label": "Watch the gameplay trailer",
+    "note": "Public Roblox experience by @EdryStarz. Roblox maturity label: Content May Vary, ages 16+. Free to play; game passes are optional purchases on Roblox. The place file and scripts are not published in a public repository.",
+    "motif": "ORDER \u2192 CONVEYOR \u2192 REACTION"
+  },
+  {
     "slug": "careerpilot-local",
     "name": "CareerPilot Local",
     "category": "Desktop",
